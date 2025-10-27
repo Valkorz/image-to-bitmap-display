@@ -1,22 +1,24 @@
+// ...existing code...
 {
-	"version":"2.0.0",
-	"tasks":[
-		{      
-			"label": "CMake Build",      
-			"type": "shell",      
-			"command": "cmake",      
-			"args": [        
-			"--build",        
-			"."      
-			],      
-			"group": {        
-			"kind": "build",        
-			"isDefault": true      
-			},      
-			"problemMatcher": [        
-			"$gcc"      
-			],      
-			"detail": "Task for building the project using CMake"    
-			},
-	]
+    "version":"2.0.0",
+    "tasks":[
+        {      
+            "label": "CMake Build",      
+            "type": "shell",      
+            "command": "cmake",      
+            "args": [        
+                "--build",        
+                "build"      
+            ],      
+            "group": {        
+                "kind": "build",        
+                "isDefault": true      
+            },      
+            "problemMatcher": [        
+                "$gcc"      
+            ],      
+            "detail": "Task for building the project using CMake"
+        }
+    ]
 }
+// ...existing code...

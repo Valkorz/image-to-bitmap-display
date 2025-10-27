@@ -14,13 +14,13 @@ file(GLOB SOURCES "src/*.cpp")
 add_library(itbd STATIC ${SOURCES})
 
 # Build library
-install(TARGETS itbd DESTINATION lib)
+# install(TARGETS itbd DESTINATION lib)
 install(DIRECTORY include/ DESTINATION include)
 
 # Libraries
 find_package(OpenCV REQUIRED)
 
 # Output
-add_executable(main main.c)
+add_executable(main main.cpp)
 target_link_libraries(main itbd)
 target_link_libraries(main ${OpenCV_LIBS})

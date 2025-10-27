@@ -1,0 +1,13 @@
+build/
+
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+*.sln
+*.vcxproj*
+*.vcxproj.user
+
+Thumbs.db
+.DS_Store
